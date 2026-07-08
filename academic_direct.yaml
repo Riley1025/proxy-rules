@@ -55,3 +55,7 @@ rules:
   - DOMAIN-SUFFIX,aip.org,DIRECT
   - DOMAIN-SUFFIX,ieee.org,DIRECT
   - DOMAIN-SUFFIX,worldscientific.com,DIRECT
+  # 音乐直连
+  - DOMAIN-SUFFIX,kuwo.cn,DIRECT
+  - DOMAIN-SUFFIX,kuwo.com,DIRECT
+  - DOMAIN-SUFFIX,koowo.com,DIRECT
