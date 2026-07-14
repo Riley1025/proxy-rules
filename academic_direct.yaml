@@ -5,6 +5,7 @@ rules:
   - PROCESS-NAME,KwMusic.exe,DIRECT
   - PROCESS-NAME,KwService.exe,DIRECT
   - PROCESS-NAME,KwWebKit.exe,DIRECT
+  - PROCESS-NAME,MoeKoe Music.exe,DIRECT
 
   # 校园网直连
   - DOMAIN-SUFFIX,ustc.edu.cn,DIRECT
