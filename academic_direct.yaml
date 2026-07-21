@@ -15,7 +15,6 @@ rules:
   - DOMAIN-SUFFIX,publish.acs.org,DIRECT
   - DOMAIN-SUFFIX,acs.org,DIRECT
   - DOMAIN-SUFFIX,immersivetranslate.com,DIRECT
-  - DOMAIN-SUFFIX,simion.com,DIRECT
   - DOMAIN-SUFFIX,pdf.sciencedirectassets.com,DIRECT
   - DOMAIN-SUFFIX,sciencedirectassets.com,DIRECT
   - DOMAIN-SUFFIX,sciencedirect.com,DIRECT
@@ -63,5 +62,4 @@ rules:
   - DOMAIN-KEYWORD,koowo,DIRECT
   - DOMAIN-KEYWORD,kwcdn,DIRECT
   # 其他直连
-  - DOMAIN-SUFFIX,simion.com,DIRECT
   - DOMAIN-SUFFIX,toi.teracloud.jp,DIRECT
